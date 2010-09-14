@@ -1,0 +1,46 @@
+h3. Description
+
+A simple bot recording when users last spoke, storing the user, channel, time, and what the user said into memory.
+
+h3. Code
+
+bc.. bot = Cinch.setup do
+  server "irc.freenode.org"
+  nick "Cinchbot"
+  channels %w(#cinch)
+end
+
+seen = {}
+
+bot.on(:privmsg) do |m|
+  seen[m.nick] = [m.channel, m.text, Time.new]
+end
+
+bot.plugin("seen :nick") do |m|
+  nick = m.args[:nick]
+
+  if nick == bot.options.nick
+    m.reply "That's me!"
+  elsif nick == m.nick
+    m.reply "That's you!"
+  elsif seen.has_key?(nick)
+    chan, message, time = seen[nick]    
+    m.reply "I last saw #{nick} at #{time} in #{chan} saying #{message}"
+  else
+    m.reply "I haven't seen #{nick}"
+  end
+end
+
+bot.run
+
+h3. Output
+
+bc.. Cinchbot has joined #cinch
+hulk_hogan> hi
+injekt> hi
+injekt> !seen Cinchbot
+Cinchbot> That's me!
+@injekt> !seen injekt
+Cinchbot> That's you!
+injekt> !seen hulk_hogan
+Cinchbot> I last saw hulk_hogan at 2010-04-24 13:54:58 +0100 in #cinch saying hi
