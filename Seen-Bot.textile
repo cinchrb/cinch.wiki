@@ -40,7 +40,7 @@ hulk_hogan> hi
 injekt> hi
 injekt> !seen Cinchbot
 Cinchbot> That's me!
-@injekt> !seen injekt
+injekt> !seen injekt
 Cinchbot> That's you!
 injekt> !seen hulk_hogan
 Cinchbot> I last saw hulk_hogan at 2010-04-24 13:54:58 +0100 in #cinch saying hi
