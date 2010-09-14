@@ -1,11 +1,7 @@
 h3. Code
-
-
-
 bc.. 
-  # require 'rubygems'
+  # require 'rubygems'  
   # require 'cinch'
-
 
   irc = Cinch.setup :verbose => true do
   server "irc.freenode.org"
