@@ -1,0 +1,39 @@
+.h3 Description
+
+This bot will respond to the !say, !me, !join, !part, and !about commands. Try 'em
+
+bc.. #!/usr/bin/env ruby
+
+require 'cinch'
+
+bot = Cinch.setup do
+  server "irc.freenode.org"
+  channels %w( #cinch )
+  verbose true
+end
+
+bot.plugin :about do |m|
+  m.reply "Cinch IRC Microframework - http://rdoc.injekt.net/cinch | http://github.com/injekt/cinch"
+end
+
+bot.plugin "say :text" do |m|
+  m.reply m.args[:text]
+end
+
+bot.plugin "me :action" do |m|
+  m.action m.args[:action]
+end
+
+bot.plugin "join :channel", :nick => 'injekt' do |m|
+  bot.join m.args[:channel]
+end
+
+bot.plugin "part :channel", :nick => 'injekt' do |m|
+  bot.part m.args[:channel]
+end
+
+bot.plugin "part", :nick => 'injekt' do |m|
+  bot.part m.channel
+end
+
+bot.run
