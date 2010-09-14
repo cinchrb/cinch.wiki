@@ -1,0 +1,32 @@
+Cinch supports custom patterns for use with named parameters
+
+h3. Code
+
+bc.. require 'cinch'
+
+bot = Cinch.setup do 
+  server "irc.freenode.org"
+  channels %w{ #cinch }
+end
+
+bot.add_custom_type(:friends, "(injekt|lee|john|bob)")
+bot.add_custom_type(:hex, "([\\dA-Fa-f]+?)")
+
+bot.plugin("I like :person-friends", :prefix => false) do |m|
+  m.reply "I like #{m.args[:person]} too!"
+end
+
+bot.plugin("checkhex :n-hex") do |m|
+  m.answer "Yes, #{m.args[:n]} is indeed hex."
+end
+
+bot.run
+
+h3. Output
+
+bc.. injekt> I like spongebob
+injekt> I like bob
+Cinch: I like bob too!
+injekt> !checkhex ----
+injekt> !checkhex 15
+Cinch: Yes, 15 is indeed hex.
