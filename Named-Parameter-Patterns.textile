@@ -1,0 +1,19 @@
+Yes, Cinch now supports basic types for named parameters. Instead of having to do stuff like
+
+bc.. bot.plugin "say :text" do |m|
+  if m.args[:text] =~ /^(\d+?)\s(.*?)$/
+     $1.to_i.times {
+       m.reply $2
+     }
+  end
+end
+
+p. Which frankly looks pretty horrible, even if you could write it a little better. You can now do the following:
+
+bc.. bot.plugin "say :n-digit :text" do |m|
+  m.args[:n].to_i.times {
+    m.reply m.args[:text]
+  }
+end
+
+p. As you can see, Cinch now realises the first parameter should be a digit, and only matches if it is. Other types which currently exists are word and string, with more on their way. Check out "Cinch::Base#compile":http://rdoc.injekt.net/cinch/Cinch/Base.html#method-i-compile for more information
