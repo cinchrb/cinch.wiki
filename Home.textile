@@ -6,3 +6,9 @@ Current examples:
 * [[Seen Bot]]
 * [[Message Bot]]
 * [[Welcome Bot]]
+
+More examples will be added soon.
+
+h3. Notes
+
+Cinch is currently in the early stages of development. Please help me by contributing bugfixes, patches, or feature requests.
