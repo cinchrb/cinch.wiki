@@ -1,5 +1,6 @@
 h3. Code
-bc.. require 'rubygems'  
+bc.. 
+require 'rubygems'  
 require 'cinch'
 
 irc = Cinch.setup :verbose => true do
