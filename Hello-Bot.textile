@@ -1,0 +1,16 @@
+h3. Code
+<pre><code>irc = Cinch.setup :verbose => true do
+  server "irc.freenode.org"
+  nick "Cinchbot"
+  channels %w(#cinch)
+end
+
+irc.plugin("hello") do |m|
+  m.reply "Hello, #{m.nick}!"
+end
+
+irc.run</code></pre>
+
+h3. Output
+<pre><code>injekt> !hello
+Cinchbot> Hello, injekt!</pre></code>
