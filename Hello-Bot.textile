@@ -1,6 +1,13 @@
 h3. Code
 
-bc.. irc = Cinch.setup :verbose => true do
+
+
+bc.. 
+  # require 'rubygems'
+  # require 'cinch'
+
+
+  irc = Cinch.setup :verbose => true do
   server "irc.freenode.org"
   nick "Cinchbot"
   channels %w(#cinch)
