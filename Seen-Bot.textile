@@ -1,6 +1,6 @@
 h3. Description
 
-A simple bot recording when users last spoke, storing the user, channel, time, and what the user said into memory.
+A simple bot recording when users last spoke. Storing the user, channel, time, and what the user said into memory.
 
 h3. Code
 
