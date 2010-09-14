@@ -1,1 +1,8 @@
-Welcome to the cinch wiki!
+This wiki is intended to provide a common place for examples. 
+
+Current examples:
+
+* [[Hello Bot]] 
+* [[Seen Bot]]
+* [[Message Bot]]
+* [[Welcome Bot]]
