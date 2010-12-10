@@ -102,7 +102,7 @@ message_split_start
 message_split_end
 -----------------
 :Type: String
-:Default value: `" ..."
+:Default value: `" ..."`
 :Description: When a message is too long to be sent as a whole, it will be split and the value of this option will be appended to all but the last parts of the message.
 
 max_messages
