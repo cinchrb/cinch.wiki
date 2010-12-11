@@ -2,42 +2,64 @@ Options
 =======
 Note: This page describes options of Cinch. It does not describe how to set options specific to plugins.
 
-server
-------
-:Type: String
-:Default value: `"localhost"`
-:Description: The IRC server to connect to
-
-port
-----
-:Type: Fixnum
-:Default value: `6667`
-:Description: The port the IRC server is listening on
-
-ssl
----
-:Type: Boolean
-:Default value: `false`
-:Description: Use SSL to connect to the server?
-
-Notes
-~~~~~
-- You will want to set the correct port when using SSL
-- At the moment (Cinch v1.0.2), Cinch will **not** verify the SSL
-  certificate when connecting. This will change with Cinch v1.1.0.
-- Beginning with Cinch v1.1.0, this option will become a set of nested
-  options to allow finer control.
-
-password
+channels
 --------
-:Type: String
-:Default value: `nil`
-:Description: A server password for access to private servers.
+:Type: Array<String>
+:Default value: `[]`
+:Description: Channels in this list will be joined upon connecting.
 
 Notes
 ~~~~~
-- Some networks allow you to use the server password for
-  authenticating with services (e.g. NickServ).
+- To automatically join password-protected channels, just append the
+  password to the channel's name, separated by a space, e.g.
+  "#mychannel mypassword".
+
+encoding
+--------
+:Type: String, Encoding
+:Default value: `Encoding.default_external`
+:Description: This determines which encoding text received from IRC will have.
+
+Notes
+~~~~~
+- To understand how `Encoding.default_external` is set, please read
+  http://ruby.runpaint.org/encoding
+- We will soon provide additional information on how Cinch is handling
+  encodings.
+
+max_messages
+------------
+:Type: Fixnum
+:Default value: `nil`
+:Description: When an overlong message gets split, only `max_messages` parts will be sent to the recipient.
+
+Notes
+~~~~~
+- Set this option to `nil` to disable any limit.
+
+messages_per_second
+-------------------
+:Type: Float
+:Default value: `0.5`
+:Description: How many incoming messages the server processes per second. This is used for throttling.
+
+Notes
+~~~~~
+- If your bot gets kicked for excess flood, try lowering the value of
+  messages_per_second.
+  - See also: server_queue_size
+
+message_split_end
+-----------------
+:Type: String
+:Default value: `" ..."`
+:Description: When a message is too long to be sent as a whole, it will be split and the value of this option will be appended to all but the last parts of the message.
+
+message_split_start
+-------------------
+:Type: String
+:Default value: `"... "`
+:Description: When a message is too long to be sent as a whole, it will be split and the value of this option will be prepended to all but the first parts of the message.
 
 nick
 ----
@@ -51,69 +73,16 @@ Notes
   finds a free nick.
 - You really should set this option instead of using the default.
 
-realname
+password
 --------
 :Type: String
-:Default value: `"cinch"`
-:Description: The real name Cinch will connect with.
-
-verbose
--------
-:Type: Boolean
-:Default value: `true`
-:Description: When true, Cinch will output more detailed logs, including raw traffic
-
-Notes
-~~~~~
-- Beginning with the next release (Cinch v1.1.0), Cinch will provide a
-  more advanced mechanism for controlling logging, which will
-  deprecate this option.
-
-messages_per_second
--------------------
-:Type: Float
-:Default value: `0.5`
-:Description: How many incoming messages the server processes per second. This is used for throttling.
-
-Notes
-~~~~~
-- If your bot gets kicked for excess flood, try lowering the value of
-  messages_per_second.
-- See also: server_queue_size
-
-server_queue_size
------------------
-:Type: Fixnum
-:Default value: `10`
-:Description: The number of incoming messages the server will queue, before killing the bot for excess flood.
-
-Notes
-~~~~~
-- If your bot gets kicked for excess flood, try lowering the value of
-  server_queue_size.
-- See also: messages_per_second
-
-message_split_start
--------------------
-:Type: String
-:Default value: `"... "`
-:Description: When a message is too long to be sent as a whole, it will be split and the value of this option will be prepended to all but the first parts of the message.
-
-message_split_end
------------------
-:Type: String
-:Default value: `" ..."`
-:Description: When a message is too long to be sent as a whole, it will be split and the value of this option will be appended to all but the last parts of the message.
-
-max_messages
-------------
-:Type: Fixnum
 :Default value: `nil`
-:Description: When an overlong message gets split, only `max_messages` parts will be sent to the recipient.
+:Description: A server password for access to private servers.
 
 Notes
 ~~~~~
-- Set this option to `nil` to disable any limit.
+- Some networks allow you to use the server password for
+  authenticating with services (e.g. NickServ).
 
 plugins
 -------
@@ -150,28 +119,59 @@ Notes
 - Information on plugins and options for those will be made available
   in a separate document soon.
 
-channels
+  
+port
+----
+:Type: Fixnum
+:Default value: `6667`
+:Description: The port the IRC server is listening on
+
+realname
 --------
-:Type: Array<String>
-:Default value: `[]`
-:Description: Channels in this list will be joined upon connecting.
+:Type: String
+:Default value: `"cinch"`
+:Description: The real name Cinch will connect with.
+
+server
+------
+:Type: String
+:Default value: `"localhost"`
+:Description: The IRC server to connect to
+  
+server_queue_size
+-----------------
+:Type: Fixnum
+:Default value: `10`
+:Description: The number of incoming messages the server will queue, before killing the bot for excess flood.
 
 Notes
 ~~~~~
-- To automatically join password-protected channels, just append the
-  password to the channel's name, separated by a space, e.g.
-  "#mychannel mypassword".
+- If your bot gets kicked for excess flood, try lowering the value of
+  server_queue_size.
+- See also: messages_per_second
 
-encoding
---------
-:Type: String, Encoding
-:Default value: `Encoding.default_external`
-:Description: This determines which encoding text received from IRC will have.
+ssl
+---
+:Type: Boolean
+:Default value: `false`
+:Description: Use SSL to connect to the server?
 
 Notes
 ~~~~~
-- To understand how `Encoding.default_external` is set, please read
-  http://ruby.runpaint.org/encoding
-- We will soon provide additional information on how Cinch is handling
-  encodings.
+- You will want to set the correct port when using SSL
+- At the moment (Cinch v1.0.2), Cinch will **not** verify the SSL
+  certificate when connecting. This will change with Cinch v1.1.0.
+- Beginning with Cinch v1.1.0, this option will become a set of nested
+  options to allow finer control.
 
+verbose
+-------
+:Type: Boolean
+:Default value: `true`
+:Description: When true, Cinch will output more detailed logs, including raw traffic
+
+Notes
+~~~~~
+- Beginning with the next release (Cinch v1.1.0), Cinch will provide a
+  more advanced mechanism for controlling logging, which will
+  deprecate this option.
