@@ -12,9 +12,10 @@ This version will be released soon and it will come with many bugfixes and even 
 - Filtering of color codes and helpers for adding color codes
 - Per-server defaults for throttling and other options
 - Ability for matchers to specify targets (private/channel)
+- Per-match help messages (Example: https://gist.github.com/5543a93e31830199cbfb)
 
 # Version 1.3.0
 This version number might or might not be skipped.
 
-# Version 2.2.0
+# Version 2.0.0
 - Support for various features of DCC (CHAT, SEND, XMIT, RDCC)
