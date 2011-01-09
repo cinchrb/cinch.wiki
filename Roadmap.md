@@ -13,6 +13,8 @@ This version will be released soon and it will come with many bugfixes and even 
 - Per-server defaults for throttling and other options
 - Ability for matchers to specify targets (private/channel)
 - Per-match help messages (Example: https://gist.github.com/5543a93e31830199cbfb)
+- A command for determining the current ping to the IRC server
+- More meaningful error messages when Cinch methods are used incorrectly
 
 # Version 1.3.0
 This version number might or might not be skipped.
