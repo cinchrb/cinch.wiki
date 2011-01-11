@@ -21,3 +21,4 @@ This version number might or might not be skipped.
 
 # Version 2.0.0
 - Support for various features of DCC (CHAT, SEND, XMIT, RDCC)
+- Provide a full test suite
