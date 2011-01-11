@@ -15,6 +15,19 @@ This version will be released soon and it will come with many bugfixes and even 
 - Per-match help messages (Example: https://gist.github.com/5543a93e31830199cbfb)
 - A command for determining the current ping to the IRC server
 - More meaningful error messages when Cinch methods are used incorrectly
+- A method for determining the bot's ping
+- An API for accessing plugin information
+- A :leaving signal, combining :part, :quit, :kick and :kill
+- A way of changing a plugin's prefix/suffix, from the bot's config
+- Fully support ACTIONs (/me)
+- Support for multiple loggers at once
+- Fine-grained log levels
+- Methods for setting the bot's global modes
+- Methods for getting all ops, half-ops etc in a channel
+- Rejoin dynamically joined channels after a reconnect
+- A new option for message splitting that prefixes each part with the addressed nickname
+- Make Bot#msg behave like Kernel#puts with regard to arrays
+
 
 # Version 1.3.0
 This version number might or might not be skipped.
