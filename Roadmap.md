@@ -2,9 +2,6 @@ This document will list all currently planned features for future versions of Ci
 
 Note: If you want to propose a feature, please **do not** do so by editing this document but by either talking to us in person or by opening an issue in our bugtracker.
 
-# Version 1.1.0
-This version will be released soon and it will come with many bugfixes and even more improvements and new features. The exact list of changes will be available from the changelog and we will not bother with adding them here, sorry!
-
 # Version 1.2.0
 - An API for plugging in persistent stores
 - Support for SASL
