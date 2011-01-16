@@ -17,13 +17,11 @@ Notes
 encoding
 --------
 :Type: String, Encoding
-:Default value: `Encoding.default_external`
+:Default value: `:irc`
 :Description: This determines which encoding text received from IRC will have.
 
 Notes
 ~~~~~
-- To understand how `Encoding.default_external` is set, please read
-  http://ruby.runpaint.org/encoding
 - We will soon provide additional information on how Cinch is handling
   encodings.
 
@@ -73,6 +71,12 @@ Notes
   finds a free nick.
 - You really should set this option instead of using the default.
 
+nicks
+-----
+:Type: Array<String>
+:Default value: `nil`
+:Description: This option overrules `nick` and allows Cinch to try multiple nicks before adding underscores.
+
 password
 --------
 :Type: String
@@ -84,6 +88,18 @@ Notes
 - Some networks allow you to use the server password for
   authenticating with services (e.g. NickServ).
 
+
+ping_interval
+-------------
+:Type: Number
+:Default value: `120`
+:Description: The server will be pinged every X seconds, to keep the connection alive.
+
+Notes
+~~~~~
+- The ping interval should be smaller than `timeouts.read` to prevent Cinch from falsely declaring a connection dead.
+
+  
 plugins
 -------
 
@@ -100,13 +116,16 @@ Notes
 
 plugins.prefix
 ~~~~~~
-:Type: String, Regexp
-:Default value: `"!"`
+:Type: String, Regexp, Lambda
+:Default value: `/^!/`
 :Description: A prefix that will be prepended to all plugin commands.
 
-Notes
-#####
-- The next version of Cinch (Cinch v1.1.0) will also support procs.
+plugins.suffix
+~~~~~~
+:Type: String, Regexp, Lambda
+:Default value: `nil`
+:Description: A suffix that will be appended to all plugin commands.
+
 
 plugins.options
 ~~~~~~~
@@ -152,17 +171,34 @@ Notes
 
 ssl
 ---
+
+ssl.use
+~~~~~~~
 :Type: Boolean
 :Default value: `false`
-:Description: Use SSL to connect to the server?
+:Description: Sets if SSL should be used
 
+ssl.verify
+~~~~~~~~~~
+:Type: Boolean
+:Default value: `false`
+:Description: Sets if the SSL certificate should be verified
+
+ssl.ca_path
+~~~~~~~~~~~
+:Type: String
+:Default value: `"/etc/ssl/certs"`
+:Description: The path to a directory with certificates. This has to be set properly for `ssl.verify` to work.
+
+ssl.client_cert
+~~~~~~~~~~~~~~~
+:Type: String
+:Default value: `nil`
+:Description: The path to a client certificate, which some networks can use for authentication (see http://www.oftc.net/oftc/NickServ/CertFP)
+        
 Notes
-~~~~~
+#####
 - You will want to set the correct port when using SSL
-- At the moment (Cinch v1.0.2), Cinch will **not** verify the SSL
-  certificate when connecting. This will change with Cinch v1.1.0.
-- Beginning with Cinch v1.1.0, this option will become a set of nested
-  options to allow finer control.
 
 verbose
 -------
@@ -175,3 +211,18 @@ Notes
 - Beginning with the next release (Cinch v1.1.0), Cinch will provide a
   more advanced mechanism for controlling logging, which will
   deprecate this option.
+
+timeouts
+--------
+
+timeouts.read
+~~~~~~~~~~~~~
+:Type: Number
+:Default value: `240`
+:Description: If no data has been received for this amount of seconds, the connection will be considered dead.
+
+timeouts.connect
+~~~~~~~~~~~~~~~~
+:Type: Number:
+:Default value: `10`
+:Description: Give up connecting after his amount of seconds.
