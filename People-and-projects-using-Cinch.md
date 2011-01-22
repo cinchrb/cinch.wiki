@@ -16,3 +16,6 @@ Geass is the service bot in #subtle (the official channel of the tiling window m
 GitBot is a Cinch bot that contains a Sinatra server that listens to GitHub webhooks. The bot announces incoming commit messages on a set of IRC channels. It also contains a git post-receive script that enables you to use the bot with your own git repositories. Available as a Ruby gem.
 
 ***
+
+#### [tf2.pug.na](https://github.com/qpingu/tf2.pug.na-IRC-bot) @ irc://irc.gamesurge.net/#tf2.pug.na
+tf2.pug.na is a TF2 pug organizer. Players sign up for a number of classes and when minimum requirements are met, captains take turns picking teams and the game starts. Uses multiple Cinch instances as messenger bots to avoid spam limits.
