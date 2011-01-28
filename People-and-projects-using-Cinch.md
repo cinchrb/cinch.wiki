@@ -22,5 +22,5 @@ tf2.pug.na is a TF2 pug organizer. Players sign up for a number of classes and w
 
 ***
 
-#### [gem-testers-bot]() @ #gem-testers on freenode
+#### [gem-testers-bot](https://github.com/dominikh/gemtester) @ #gem-testers on freenode
 Gem Testers is a publication service for test results. The bot retrieves results for a given gem and additionally reports on the number of results posted on the hour.
