@@ -19,3 +19,8 @@ GitBot is a Cinch bot that contains a Sinatra server that listens to GitHub webh
 
 #### [tf2.pug.na](https://github.com/qpingu/tf2.pug.na-IRC-bot) @ irc://irc.gamesurge.net/#tf2.pug.na
 tf2.pug.na is a TF2 pug organizer. Players sign up for a number of classes and when minimum requirements are met, captains take turns picking teams and the game starts. Uses multiple Cinch instances as messenger bots to avoid spam limits.
+
+***
+
+#### [gem-testers-bot]() @ #gem-testers on freenode
+Gem Testers is a publication service for test results. The bot retrieves results for a given gem and additionally reports on the number of results posted on the hour.
