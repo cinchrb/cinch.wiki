@@ -200,6 +200,12 @@ Notes
 #####
 - You will want to set the correct port when using SSL
 
+user
+-----
+:Type: String
+:Default value: `"cinch"`
+:Description: The user name to use when connecting to the IRC server.
+
 verbose
 -------
 :Type: Boolean
