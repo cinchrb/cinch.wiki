@@ -45,7 +45,7 @@ UTF-8.
 If text you send contains only characters that fit inside the
 CP1252 code page, the entire line will be sent that way.
 
-If the text doesn't fit inside the CP1252 code page, (for eaxmple if
+If the text doesn't fit inside the CP1252 code page, (for example if
 you type Eastern European characters, or Russian) it will be sent as
 UTF-8. Only UTF-8 capable clients will be able to see these characters
 correctly.
