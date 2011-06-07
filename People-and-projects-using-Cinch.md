@@ -28,4 +28,4 @@ Gem Testers is a publication service for test results. The bot retrieves results
 ***
 
 #### [Bwanana](https://github.com/crshd/Bwanana) @ irc://irc.freenode.net/#pixelfuckers
-Bwanana is the bot for [pixelfuckers](http://pixelfuckers.org) IRC channel on freenode. It's based on #subtle's _Geass_, re-using some of it's functionality, with some added stuff like RSS feed checking, capability to add administrators, pokes, on-the-fly /nick changes, Google search, weather, and other small modifications.
+Bwanana is the bot for [pixelfuckers](http://pixelfuckers.org) IRC channel on freenode. It's based on #subtle's _Geass_, re-using some of its functionality, with some added stuff like RSS feed checking, capability to add administrators, pokes, on-the-fly /nick changes, Google search, weather, and other small modifications.
