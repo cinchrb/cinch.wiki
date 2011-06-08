@@ -8,7 +8,7 @@ Easy to learn means that our users should not be confronted with
 IRC internals. We do, however, expect our users to have a basic
 understanding in IRC nomenclature, for example terms
 like "channel", "nick" and "join" should not be new to you. You
-do, however, not have to know what the numeral "332" means, or
+do not, however, have to know what the numeral "332" means, or
 any other numeral for that matter.
 
 Being easy to learn also implies, in our opinion, that *convention
