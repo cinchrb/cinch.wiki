@@ -7,6 +7,11 @@ antinoos is a helper bot in the #debian-forums channel on OFTC. It provides memo
 
 ***
 
+#### [Azurebot](https://github.com/mseymour/azurebot) (plugins only) @ irc://irc.freenode.net/#shakesoda
+Azurebot is a general-purpose bot, with various functionality such as weather, dice and twitter. A lot of scripts are still under development (a few are merely just put together and will be refined as time goes on, and proper documentation will be added at some point), and new features are already planned such as administrator authentication and timed bans. Some of the plugins were based on a bot that once was in #shakesoda, and in a way Azurebot takes over the previous bot's duties.
+
+***
+
 #### [Geass](http://hg.subforge.org/shreds/file/630e1ed6aa0b/bot/cinch.rb) @ irc://irc.freenode.net/#subtle
 Geass is the service bot in #subtle (the official channel of the tiling window manager _Subtle_), providing various helpers and announcing status reports of buildbots.
 
@@ -29,8 +34,3 @@ Gem Testers is a publication service for test results. The bot retrieves results
 
 #### [Bwanana](https://github.com/crshd/Bwanana) @ irc://irc.freenode.net/#pixelfuckers
 Bwanana is the bot for [pixelfuckers](http://pixelfuckers.org) IRC channel on freenode. It's based on #subtle's _Geass_, re-using some of its functionality, with some added stuff like RSS feed checking, capability to add administrators, pokes, on-the-fly /nick changes, Google search, weather, and other small modifications.
-
-***
-
-#### [Azurebot](https://github.com/mseymour/azurebot) (plugins only) @ irc://irc.freenode.net/#shakesoda
-Azurebot is a general-purpose bot, with various functionality such as weather, dice and twitter. A lot of scripts are still under development (a few are merely just put together and will be refined as time goes on, and proper documentation will be added at some point), and new features are already planned such as administrator authentication and timed bans. Some of the plugins were based on a bot that once was in #shakesoda, and in a way Azurebot takes over the previous bot's duties.
