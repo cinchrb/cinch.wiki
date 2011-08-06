@@ -7,7 +7,7 @@ antinoos is a helper bot in the #debian-forums channel on OFTC. It provides memo
 
 ***
 
-#### [Azurebot](https://github.com/mseymour/azurebot) (plugins only) @ irc://irc.freenode.net/#shakesoda
+#### [Azurebot](https://github.com/mseymour/azurebot) @ irc://irc.freenode.net/#shakesoda
 Azurebot is a general-purpose bot, with various functionality such as weather, dice and twitter. A lot of scripts are still under development (a few are merely just put together and will be refined as time goes on, and proper documentation will be added at some point), and new features are already planned such as administrator authentication and timed bans. Some of the plugins were based on a bot that once was in #shakesoda, and in a way Azurebot takes over the previous bot's duties.
 
 ***
