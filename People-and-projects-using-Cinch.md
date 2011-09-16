@@ -12,7 +12,7 @@ Azurebot is a general-purpose bot, with various functionality such as weather, d
 
 ***
 
-#### [Geass](http://hg.subforge.org/shreds/file/630e1ed6aa0b/bot/cinch.rb) @ irc://irc.freenode.net/#subtle
+#### [Geass](http://subforge.org/projects/shreds/repository/entry/bot/cinch.rb) @ irc://irc.freenode.net/#subtle
 Geass is the service bot in #subtle (the official channel of the tiling window manager _Subtle_), providing various helpers and announcing status reports of buildbots.
 
 ***
