@@ -19,13 +19,14 @@ end
 A common mistake is to try and use plugin options on class level, for example to manipulate matches. This cannot work because the class itself is not connected to any bot. Plugin options only work in instance methods of plugins.
 
 The following is not possible:
+
 ```ruby
 class MyPlugin
   include Cinch::Plugin
 
   match(config[:pattern])
   def execute(m)
-    # …
+    # ...
   end
 end
 ```
