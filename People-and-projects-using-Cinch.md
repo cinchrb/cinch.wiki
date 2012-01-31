@@ -34,3 +34,9 @@ Gem Testers is a publication service for test results. The bot retrieves results
 
 #### [Bwanana](https://github.com/crshd/Bwanana) @ irc://irc.freenode.net/#pixelfuckers
 Bwanana is the bot for [pixelfuckers](http://pixelfuckers.org) IRC channel on freenode. It's based on #subtle's _Geass_, re-using some of its functionality, with some added stuff like RSS feed checking, capability to add administrators, pokes, on-the-fly /nick changes, Google search, weather, and other small modifications.
+
+***
+
+#### [Showbot](https://github.com/mutewinter/Showbot) @ irc://irc.freenode.net/#5by5
+
+Showbot is an IRC bot with a web interface written for the [5by5](http://5by5.tv) chatroom. Read lots more about its creation in [this blog post](http://pileofturtles.com/2011/07/showbot/).
