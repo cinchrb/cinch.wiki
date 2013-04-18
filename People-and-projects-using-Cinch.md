@@ -40,3 +40,8 @@ Bwanana is the bot for [pixelfuckers](http://pixelfuckers.org) IRC channel on fr
 #### [Showbot](https://github.com/mutewinter/Showbot) @ irc://irc.freenode.net/#5by5
 
 Showbot is an IRC bot with a web interface written for the [5by5](http://5by5.tv) chatroom. Read lots more about its creation in [this blog post](http://pileofturtles.com/2011/07/showbot/).
+
+***
+
+#### [Logbot](https://github.com/dannvix/Logbot)
+LogBot is a simple IRC logger with a read-only web interface, which features realtime updates. Powered by Cinch, its agent monitors all the activity in specified channels, then writes into database (Redis), and the web interface (Sinatra) updates as well.
