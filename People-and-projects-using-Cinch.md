@@ -45,3 +45,9 @@ Showbot is an IRC bot with a web interface written for the [5by5](http://5by5.tv
 
 #### [Logbot](https://github.com/dannvix/Logbot)
 LogBot is a simple IRC logger with a read-only web interface, which features realtime updates. Powered by Cinch, its agent monitors all the activity in specified channels, then writes into database (Redis), and the web interface (Sinatra) updates as well.
+
+***
+
+#### Eve @ irc://irc.sinsira.net/#general
+
+As of now Eve doesn't have a repository. Eve is a helper bot, as of now it can oper up, give Twitter statuses, search Google for the top result, provide a random haiku, random quotes, interesting sites, and much more. More is to come of course. You can type !help to get help whilst in a channel it's present in.
