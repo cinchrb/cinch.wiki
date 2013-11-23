@@ -9,7 +9,7 @@ antinoos is a helper bot: it provides memos, translation help (via Google), Goog
 
 #### [ArchiveBot](https://github.com/ArchiveTeam/ArchiveBot) @ irc://irc.efnet.net/#archivebot
 
-ArchiveBot is a website archiving service run by [Archive Team](http://archiveteam.org).  It is designed to archive smaller (~10-15 GB) websites, package them into [WARCs](https://en.wikipedia.org/wiki/Web_ARChive), and uploads them to places like the [Internet Archive](https://archive.org).
+ArchiveBot is a website archiving service run by [Archive Team](http://archiveteam.org); Cinch is used to provide a command and reporting interface.  ArchiveBot is designed to archive smaller (~10-15 GB) websites, package them into [WARCs](https://en.wikipedia.org/wiki/Web_ARChive), and uploads them to places like the [Internet Archive](https://archive.org).
 
 ***
 
