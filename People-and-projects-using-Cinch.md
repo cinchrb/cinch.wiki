@@ -7,6 +7,12 @@ antinoos is a helper bot: it provides memos, translation help (via Google), Goog
 
 ***
 
+#### [ArchiveBot](https://github.com/ArchiveTeam/ArchiveBot) @ irc://irc.efnet.net/#archivebot
+
+ArchiveBot is a website archiving service run by [Archive Team](http://archiveteam.org).  It is designed to archive smaller (~10-15 GB) websites, package them into [WARCs](https://en.wikipedia.org/wiki/Web_ARChive), and uploads them to places like the [Internet Archive](https://archive.org).
+
+***
+
 #### [Azurebot](https://github.com/mseymour/azurebot) @ irc://irc.freenode.net/#shakesoda
 Azurebot is a general-purpose bot, with various functionality such as weather, dice and twitter. A lot of scripts are still under development (a few are merely just put together and will be refined as time goes on, and proper documentation will be added at some point), and new features are already planned such as administrator authentication and timed bans. Some of the plugins were based on a bot that once was in #shakesoda, and in a way Azurebot takes over the previous bot's duties.
 
