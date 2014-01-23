@@ -54,6 +54,6 @@ LogBot is a simple IRC logger with a read-only web interface, which features rea
 
 ***
 
-#### [Eve] (https://github.com/Namasteh/Eve-Bot) @ irc://rawr.coreirc.org/#Eve
+#### [Eve] (https://github.com/Namasteh/Eve-Bot) @ irc://rawr.sinsira.net/#Eve
 
 Eve is a helper bot, as of now it can oper up, give Twitter statuses, search Google for the top result, provide a random haiku, random quotes, interesting sites, and much more. More is to come of course. You can type !help to get help whilst in a channel it's present in.
