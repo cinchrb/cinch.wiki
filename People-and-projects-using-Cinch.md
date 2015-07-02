@@ -57,3 +57,8 @@ LogBot is a simple IRC logger with a read-only web interface, which features rea
 #### [Eve] (https://github.com/Namasteh/Eve-Bot) @ irc://irc.sinsira.net/#Eve
 
 Eve is a helper bot, as of now it can oper up, give Twitter statuses, search Google for the top result, provide a random haiku, random quotes, interesting sites, and much more. More is to come of course. You can type !help to get help whilst in a channel it's present in.
+
+#### [m0hsl-irc-bot] (https://github.com/jasiek/m0hsl-irc-bot) @ irc://irc.freenode.net/#lhs-radio
+
+This bot is used to follow and notify channel users of radio activity initiated by the callsign M0HSL. It is
+integrated with [pskreporter](http://pskreporter.info), a service for radio amateurs used for propagation analysis.
