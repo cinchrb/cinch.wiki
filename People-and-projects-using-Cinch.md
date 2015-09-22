@@ -62,3 +62,7 @@ Eve is a helper bot, as of now it can oper up, give Twitter statuses, search Goo
 
 This bot is used to follow and notify channel users of radio activity initiated by the callsign M0HSL. It is
 integrated with [pskreporter](http://pskreporter.info), a service for radio amateurs used for propagation analysis.
+
+#### [yossarian-bot] (https://github.com/woodruffw/yossarian-bot) @ irc://irc.rizon.net/#yossarian-bot
+
+A general purpose service bot, with a diverse range of plugins/actions. Provides simple facilities for both bot and channel administration, as well as neat features (Catch-22 quotes, Google/WolframAlpha/Wikipedia, code evaluation, etc).
