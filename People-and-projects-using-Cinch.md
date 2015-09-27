@@ -66,3 +66,7 @@ integrated with [pskreporter](http://pskreporter.info), a service for radio amat
 #### [yossarian-bot] (https://github.com/woodruffw/yossarian-bot) @ irc://irc.rizon.net/#yossarian-bot
 
 A general purpose service bot, with a diverse range of plugins/actions. Provides simple facilities for both bot and channel administration, as well as neat features (Catch-22 quotes, Google/WolframAlpha/Wikipedia, code evaluation, etc).
+
+#### [EV0002] (https://github.com/EasyRPG/EV0002) @ #easyrpg on freenode
+
+General purpose bot, provides logs, pizza and a lot of other stuff. Can link to specific GitHub issues/pull requests for configured repositories, can search in a hosted dokuwiki, notifies through webhooks.
