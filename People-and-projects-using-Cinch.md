@@ -70,3 +70,7 @@ A general purpose service bot, with a diverse range of plugins/actions. Provides
 #### [EV0002] (https://github.com/EasyRPG/EV0002) @ #easyrpg on freenode
 
 General purpose bot, provides logs, pizza and a lot of other stuff. Can link to specific GitHub issues/pull requests for configured repositories, can search in a hosted dokuwiki, notifies through webhooks.
+
+#### [ESAEBSAD](https://github.com/xbony2/Experimental-Self-Aware-Electronic-Based-Space-Analyzing-Droid) @ #ftb-wiki and #nuclearcontrol2 on espernet
+
+Used for wiki manipulation and other general-purpose things (mostly including inappropriate jokes).
