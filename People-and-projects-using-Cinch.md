@@ -58,19 +58,33 @@ LogBot is a simple IRC logger with a read-only web interface, which features rea
 
 Eve is a helper bot, as of now it can oper up, give Twitter statuses, search Google for the top result, provide a random haiku, random quotes, interesting sites, and much more. More is to come of course. You can type !help to get help whilst in a channel it's present in.
 
+***
+
 #### [m0hsl-irc-bot] (https://github.com/jasiek/m0hsl-irc-bot) @ irc://irc.freenode.net/#lhs-radio
 
 This bot is used to follow and notify channel users of radio activity initiated by the callsign M0HSL. It is
 integrated with [pskreporter](http://pskreporter.info), a service for radio amateurs used for propagation analysis.
 
+***
+
 #### [yossarian-bot] (https://github.com/woodruffw/yossarian-bot) @ irc://irc.rizon.net/#yossarian-bot
 
 A general purpose service bot, with a diverse range of plugins/actions. Provides simple facilities for both bot and channel administration, as well as neat features (Catch-22 quotes, Google/WolframAlpha/Wikipedia, code evaluation, etc).
+
+***
 
 #### [EV0002] (https://github.com/EasyRPG/EV0002) @ #easyrpg on freenode
 
 General purpose bot, provides logs, pizza and a lot of other stuff. Can link to specific GitHub issues/pull requests for configured repositories, can search in a hosted dokuwiki, notifies through webhooks.
 
+***
+
 #### [ESAEBSAD](https://github.com/xbony2/Experimental-Self-Aware-Electronic-Based-Space-Analyzing-Droid) @ #ftb-wiki and #nuclearcontrol2 on espernet
 
 Used for wiki manipulation and other general-purpose things (mostly including inappropriate jokes).
+
+***
+
+#### [SatanicBot/LittleHelper](https://github.com/elifoster/SatanicBot) @ #FTB-Wiki, #SatanicSanta, and #FTB-Wiki-Dev on EsperNet
+
+SatanicBot is an IRC, Twitter, FTB Wiki, and general IRC bot. It allows for custom authentication, changing/getting wiki information, generating random data, publishing tweets on the [@LittleHelperBot](https://twitter.com/littlehelperbot) Twitter account, getting weather forecasts and current information, and other general stuff. If one has Twitter access codes, a Wunderground API key, and a Wiki to edit, they too can use SatanicBot/LittleHelper in their channels.
