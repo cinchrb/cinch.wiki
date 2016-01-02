@@ -89,6 +89,8 @@ Used for wiki manipulation and other general-purpose things (mostly including in
 
 SatanicBot is an IRC, Twitter, FTB Wiki, and general IRC bot. It allows for custom authentication, changing/getting wiki information, generating random data, publishing tweets on the [@LittleHelperBot](https://twitter.com/littlehelperbot) Twitter account, getting weather forecasts and current information, and other general stuff. If one has Twitter access codes, a Wunderground API key, and a Wiki to edit, they too can use SatanicBot/LittleHelper in their channels.
 
+***
+
 #### [mw-rc-irc](https://github.com/elifoster/mw-rc-irc) @ #FTB-Wiki-recentchanges on EsperNet
 
 mw-rc-irc is a configurable MediaWiki recent changes logger utilizing MediaWiki::Butt and Cinch. It uses a timer-based plugin to check the Recent Changes log for new changes every 15 seconds. 
