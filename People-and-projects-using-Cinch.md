@@ -79,7 +79,7 @@ General purpose bot, provides logs, pizza and a lot of other stuff. Can link to 
 
 ***
 
-#### [ESAEBSAD](https://github.com/xbony2/Experimental-Self-Aware-Electronic-Based-Space-Analyzing-Droid) @ #ftb-wiki and #nuclearcontrol2 on espernet
+#### [ESAEBSAD](https://github.com/xbony2/Experimental-Self-Aware-Electronic-Based-Space-Analyzing-Droid) @ #ftb-wiki and #ftb-wiki-dev on espernet
 
 Used for wiki manipulation and other general-purpose things (mostly including inappropriate jokes).
 
