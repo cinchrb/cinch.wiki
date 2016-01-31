@@ -91,6 +91,6 @@ SatanicBot is an IRC, Twitter, FTB Wiki, and general IRC bot. It allows for cust
 
 ***
 
-#### [mw-rc-irc](https://github.com/elifoster/mw-rc-irc) @ #FTB-Wiki-recentchanges on EsperNet
+#### [mw-rc-irc](https://github.com/elifoster/mw-rc-irc)
 
 mw-rc-irc is a configurable MediaWiki recent changes logger utilizing MediaWiki::Butt and Cinch. It uses a timer-based plugin to check the Recent Changes log for new changes every 15 seconds. 
