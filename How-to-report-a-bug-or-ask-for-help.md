@@ -1,5 +1,5 @@
 When reporting a bug, or asking us for help with a problem, either in
-our IRC channel (**which is ??**) or on the bug tracker, be sure to include the
+our IRC channel (irc://irc.freenode.net/cinch) or on the bug tracker, be sure to include the
 following information:
 
 - The version of Cinch you are using
